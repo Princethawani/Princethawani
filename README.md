@@ -5,7 +5,7 @@
 
 🌐 Website: https://princethawani.com/
 
- 
+
 
 ---
 
@@ -49,9 +49,58 @@
 ![Machine Learning](https://img.shields.io/badge/-MachineLearning-FF6F00?style=for-the-badge&logo=machine-learning&logoColor=white)
 
 
+
+# 📦 Featured Projects
+
+Open-source libraries I maintain. All published to npm.
+
+### airtime-pay
+**Unified TypeScript SDK for Airtel Money & TNM Mpamba** — Malawi's two mobile-money providers behind one interface.
+
+[![npm](https://img.shields.io/npm/v/airtime-pay?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/airtime-pay)
+[![downloads](https://img.shields.io/npm/dm/airtime-pay?style=flat-square&label=downloads&logo=npm&logoColor=white)](https://www.npmjs.com/package/airtime-pay)
+[![license](https://img.shields.io/npm/l/airtime-pay?style=flat-square&logo=opensourceinitiative&logoColor=white)](./airtime-pay/LICENSE)
+
+Automatic OAuth2 refresh, Malawian phone-number normalisation, safe tambala arithmetic, retry with exponential backoff, and a `MockProvider` for tests. Zero runtime dependencies.
+
+[View on npm](https://www.npmjs.com/package/airtime-pay) · [Source](https://github.com/princethawani/airtime-pay)
+
+### SwaggerForge
+**TypeScript-first OpenAPI/Swagger generator** — a library and CLI that documents your REST APIs automatically.
+
+[![npm](https://img.shields.io/npm/v/swaggerforge?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/swaggerforge)
+[![license](https://img.shields.io/npm/l/swaggerforge?style=flat-square&logo=opensourceinitiative&logoColor=white)](./SwaggerForge/LICENSE)
+
+Framework-agnostic core, schema inference from Zod / Joi / Class-validator, Swagger UI middleware for Express and Fastify, plugin system, Docker-ready.
+
+[View on npm](https://www.npmjs.com/package/swaggerforge) · [Source](https://github.com/princethawani/SwaggerForge)
+
+### stripe-mock-sdk
+**Drop-in Stripe mock for unit testing** — payments, subscriptions and webhooks with no network calls, API keys or test mode.
+
+[![npm](https://img.shields.io/npm/v/stripe-mock-sdk?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/stripe-mock-sdk)
+[![license](https://img.shields.io/npm/l/stripe-mock-sdk?style=flat-square&logo=opensourceinitiative&logoColor=white)](./stripe-mock-sdk/LICENSE)
+
+MWK-aware (tambala amounts), scenario presets, test-card resolution and `reset()` for test isolation.
+
+[View on npm](https://www.npmjs.com/package/stripe-mock-sdk) · [Source](https://github.com/princethawani/stripe-mock-sdk)
+
+### RyuAI
+**Vue 2 chatbot UI library** — published under the `@princethawani` scope.
+
+[![npm](https://img.shields.io/npm/v/@princethawani/ryuai?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/@princethawani/ryuai)
+[![license](https://img.shields.io/npm/l/@princethawani/ryuai?style=flat-square&logo=opensourceinitiative&logoColor=white)](./chatwidget/LICENSE)
+
+[View on npm](https://www.npmjs.com/package/@princethawani/ryuai) · [Source](https://github.com/princethawani/chatwidget)
+
+### GeoSafe101 — AI disaster prediction for Malawi
+Predicts floods and other natural disasters from historical climate data, live environmental inputs and geospatial information.
+
+[Source](https://github.com/princethawani/goesafe101)
+
 ---
 
 # GitHub Stats
-![Prince's GitHub stats](https://github-readme-stats.vercel.app/api?username=princethawani&show_icons=true&theme=radical)  
+![Prince's GitHub stats](https://github-readme-stats.vercel.app/api?username=princethawani&show_icons=true&theme=radical)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=princethawani&theme=radical)
 
