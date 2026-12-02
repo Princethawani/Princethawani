@@ -1,7 +1,8 @@
-# 💫 About Me
-👋 Hi, I’m Prince Thawani
-👀 BSc in Management Information Systems | Certified AWS Cloud Practitioner
-💻 Professional Software Developer with over 3 years of experience, working with various organizations in Malawi. Currently a Mid-Level Software Developer at iMoSyS.
+# 👋 Hi, I’m Prince Thawani 👀
+
+🎓 BSc in Management Information Systems | ☁️ AWS Certified Cloud Practitioner | 🤖 Certified AI Engineer
+
+💻 I’m a professional Software Developer with over 3 years of experience, having worked with various organisations across Malawi. Currently, I work as a Mid-Level Software Developer at iMoSyS, where I focus on building scalable software solutions, developing enterprise applications, and designing robust backend systems.
 
 🌐 Website: https://princethawani.com/
 
